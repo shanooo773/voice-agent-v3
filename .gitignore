@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# App data (ignore files, keep folders)
+call_logs/*
+!call_logs/.gitkeep
+interrupts/*
+!interrupts/.gitkeep
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
